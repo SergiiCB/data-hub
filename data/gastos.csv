@@ -1,0 +1,603 @@
+id_gasto,id_proyecto,fecha,categoria,proveedor,importe,descripcion
+G0001,p002,24-Jun-2023,material ,PR010,"3.353,25 €",
+G0002,PROY-009,17/04/2024,Viajes,CloudIB,"7.740,70 €",
+G0003,p006,2023-05-09,Suministros,PR015,5411.53,
+G0004,P013,01/12/2023,Material,DataCore Solutions,"$5,395.11",
+G0005,P011,2024-03-01,Material,Nexo Formacion,"7.326,28 €",Material oficina
+G0006,p011,04/06/2024,  VIAJES,LogiTrans,"$1,916.66",Curso formacion
+G0007,P008,30/07/2023,Marketing,Assessoria Puig,6677.86,Desplazamiento
+G0008,P001,27/11/2023,Suministros,DataCore Solutions,2970.31,Mantenimiento
+G0009,P006,2023-03-15,Marketing,Mobiliari Oficina,5319.01,Campaña difusion
+G0010,p001,,formacion ,EventoPro,1766.81,Desplazamiento
+G0011,P013,2023-05-05,Personal,ACME Suministros,923.91,Servicio externo
+G0012,p001,03/09/2023,Viajes,ConsultCat,5978.04,
+G0013, P006 ,2024-06-20,Suministros,Nexo Formacion,4195.54,Material oficina
+G0014,p001,2023-10-04,Marketing,Mobiliari Oficina,"2.610,79 €",Servicio externo
+G0015,P005,,Formacion,PR018,838.47,
+G0016,P011,01-Sep-2024,Viajes,Papeleria Marti,"3.357,12 €",Curso formacion
+G0017,P006,30-Sep-2023,  MARKETING,PR012,817.69,
+G0018,P003,30-Aug-2024,Material,Tecnodata SL,7531.98,Mantenimiento
+G0019,P001,16/08/2023,Personal,LogiTrans,6785.84,Campaña difusion
+G0020,P006,2023-05-09,Formacion,Impresa Digital,4927.91,Material oficina
+G0021,PROY-010,2024-01-24,Material,Impresa Digital,98.54,Campaña difusion
+G0022,P011,31/03/2024,Personal,Global Office,3040.75,Servicio externo
+G0023,P006,27/11/2023,Personal,PR011,"445,61 €",Curso formacion
+G0024,P011,24/04/2024,Material,TransFast,"3.467,81 €",Mantenimiento
+G0025,p010,29-Oct-2023,Marketing,CloudIB,1675.16,
+G0026,p003,2023-10-27,Viajes,LogiTrans,"$1,879.38",Mantenimiento
+G0027,P013,19-Aug-2023,Marketing,Global Office,"$6,903.77",Campaña difusion
+G0028,P007,2024-03-31,Formacion,Neteja Integral,5532.40,Curso formacion
+G0029,P014,04/04/2023,Suministros,ConsultCat,2749.13,Servicio externo
+G0030, P002 ,2024-02-20,Suministros,Nexo Formacion,"6.529,54 €",Servicio externo
+G0031,P005,2023-06-14,Suministros,InfraSys,6047.84,Curso formacion
+G0032,p011,11-Jan-2024,Material,EventoPro,4751.79,Material oficina
+G0033,P005,27/10/2023,Marketing,Seguretat Nord,"$4,939.32",Curso formacion
+G0034,P010,2023-12-02,Viajes,Tecnodata SL,4035.87,Curso formacion
+G0035, P002 ,26/11/2023,Viajes,Global Office,4216.34,Desplazamiento
+G0036,P006,,Suministros,Mobiliari Oficina,2710.46,Campaña difusion
+G0037,P011,2024-03-16,Personal,LogiTrans,"$2,700.23",Servicio externo
+G0038,P015,05-May-2024,Marketing,PR010,2511.18,
+G0039,P006,,  MATERIAL,CloudIB,1752.83,Curso formacion
+G0040,PROY-004,2023-06-10,Formacion,Viatges Catalunya,6689.20,Material oficina
+G0041, P011 ,25/01/2024,Formacion,Viatges Catalunya,"6.481,90 €",Curso formacion
+G0042, P001 ,17-Sep-2023,Suministros,DataCore Solutions,"1.910,32 €",
+G0043,P013,2023-10-17,Material,Papeleria Marti,"$6,236.09",Curso formacion
+G0044,p003,31-Aug-2023,Marketing,PR005,"$5,705.64",Material oficina
+G0045,P005,16/04/2023,Personal,InfraSys,6542.79,Material oficina
+G0046, P007 ,2023-04-30,Marketing,Mobiliari Oficina,"2.583,54 €",Mantenimiento
+G0047,PROY-011,2024-01-24,Personal,Viatges Catalunya,6082.79,Campaña difusion
+G0048,P001,,Formacion,ACME Suministros,3414.88,Servicio externo
+G0049,P005,2023-05-06,Viajes,Tecnodata SL,$180.66,Servicio externo
+G0050,P012,13/02/2023,Suministros,LogiTrans,"$5,362.31",Desplazamiento
+G0051,P002,,Viajes,Assessoria Puig,396.10,Desplazamiento
+G0052,p005,21/03/2024,Marketing,ACME Suministros,6183.44,Desplazamiento
+G0053,P003,25/03/2023,Viajes,DataCore Solutions,7847.51,Servicio externo
+G0054,P013,29/04/2023,Personal,PR003,2558.99,Curso formacion
+G0055,P014,14/11/2023,Marketing,TransFast,6933.10,Material oficina
+G0056,P013,2023-08-26,Personal,PR014,3994.82,
+G0057,p009,2024-01-07,Formacion,PR003,"2.385,44 €",Desplazamiento
+G0058,P011,14/12/2023,Viajes,LogiTrans,386.72,Desplazamiento
+G0059,P010,02/10/2023,Viajes,Impresa Digital,2938.32,Mantenimiento
+G0060,P003,11-Mar-2023,Personal,PR005,2962.31,Campaña difusion
+G0061,P001,05-Nov-2023,Formacion,Viatges Catalunya,1144.68,Desplazamiento
+G0062,p011,27/11/2023,Formacion,PR008,986.20,Mantenimiento
+G0063,P008,11/05/2023,Marketing,LogiTrans,7194.50,Material oficina
+G0064,P013,,Material,EventoPro,5708.88,Mantenimiento
+G0065,P003,2024-02-13,  VIAJES,CloudIB,4454.47,
+G0066,P009,2023-08-19,Viajes,Global Office,6164.86,Material oficina
+G0067,P003,29-Dec-2023,Formacion,Global Office,"5.136,36 €",Servicio externo
+G0068,P007,16-Dec-2023,suministros ,PR002,"$7,582.49",Desplazamiento
+G0069,P014,21/03/2023,Formacion,Impresa Digital,"$4,291.15",Servicio externo
+G0070,P010,2023-12-16,Formacion,Viatges Catalunya,377.49,Material oficina
+G0071,P001,15-Nov-2023,Viajes,Impresa Digital,"$7,117.53",Mantenimiento
+G0072,P005,07/11/2023,  MARKETING,PR008,3354.19,Desplazamiento
+G0073,P010,2023-05-06,Viajes,PR011,1089.59,Campaña difusion
+G0074,PROY-002,14/11/2023,Material,ConsultCat,6920.10,
+G0075,P015,23/10/2023,Formacion,PR011,7038.65,Material oficina
+G0076, P007 ,17-Dec-2023,Viajes,PR015,6750.65,Desplazamiento
+G0077,P009,2023-04-17,Material,Nexo Formacion,"409,68 €",Campaña difusion
+G0078,P004,19-Aug-2023,Formacion,Assessoria Puig,"5.459,17 €",Material oficina
+G0079,P007,11/10/2023,Viajes,EventoPro,"4.025,62 €",Servicio externo
+G0080,p012,2023-04-03,formacion ,TransFast,3173.99,
+G0081,P005,02-Jan-2024,Viajes,EventoPro,6535.20,Mantenimiento
+G0082,P002,2024-01-03,viajes ,PR010,5261.95,Campaña difusion
+G0083, P010 ,2023-06-18,Viajes,Tecnodata SL,1224.82,Material oficina
+G0084,P010,15-Feb-2024,Personal,Nexo Formacion,3312.50,Curso formacion
+G0085,P014,2023-03-12,Viajes,Viatges Catalunya,"2.544,33 €",Campaña difusion
+G0086, P006 ,09/01/2024,Personal,Impresa Digital,7534.81,
+G0087,P005,28-Feb-2024,Suministros,Papeleria Marti,"2.223,99 €",Mantenimiento
+G0088,P009,2024-05-01,Material,PR013,678.28,Mantenimiento
+G0089,P005,21/03/2024,Material,TransFast,1141.32,Campaña difusion
+G0090,P004,2023-06-19,viajes ,Tecnodata SL,3805.61,Servicio externo
+G0091,P001,2023-10-22,Personal,InfraSys,"6.059,49 €",Desplazamiento
+G0092, P011 ,2023-04-16,Marketing,Global Office,"7.310,18 €",
+G0093, P003 ,2023-03-17,Material,PR013,"7.020,11 €",Campaña difusion
+G0094,P010,,Personal,EventoPro,6815.92,Servicio externo
+G0095,P013,17/04/2023,suministros ,EventoPro,2395.44,Servicio externo
+G0096,P003,25/10/2024,Personal,PR013,7854.40,Servicio externo
+G0097,P001,2023-08-09,Suministros,Mobiliari Oficina,"4.604,37 €",Desplazamiento
+G0098,P012,09/03/2023,Suministros,Tecnodata SL,6170.24,Mantenimiento
+G0099, P015 ,10/03/2024,Suministros,DataCore Solutions,3020.32,Curso formacion
+G0100,P013,,Formacion,PR007,3601.65,Material oficina
+G0101,P015,04/09/2023,Personal,PR002,"$2,658.54",Material oficina
+G0102,P011,2023-09-13,Formacion,TransFast,"$3,352.63",Campaña difusion
+G0103,P008,2024-01-01,Formacion,PR010,630.58,Mantenimiento
+G0104,P002,04/07/2023,Personal,PR003,7827.75,Curso formacion
+G0105,P006,07-Feb-2024,Suministros,PR015,"7.002,70 €",
+G0106,P006,13/05/2023,Marketing,PR006,6061.63,Curso formacion
+G0107,P011,25/08/2024,Material,Neteja Integral,1548.42,
+G0108,P002,2023-06-20,  MARKETING,Neteja Integral,$316.93,Mantenimiento
+G0109,P014,05/03/2023,  MARKETING,PR008,"7.948,19 €",Mantenimiento
+G0110,P010,2023-08-04,Viajes,EventoPro,"2.438,98 €",Campaña difusion
+G0111,p015,08-Nov-2023,Viajes,Neteja Integral,6297.15,Curso formacion
+G0112,P007,18-Jun-2023,Material,LogiTrans,"6.867,45 €",Curso formacion
+G0113,P015,,Material,Assessoria Puig,1666.53,Curso formacion
+G0114,P014,17/08/2023,Formacion,Global Office,4843.23,Servicio externo
+G0115, P013 ,2024-03-14,Marketing,Assessoria Puig,"1.733,87 €",Mantenimiento
+G0116,P002,04-Feb-2024,Material,ConsultCat,"$3,076.26",Desplazamiento
+G0117,P005,16/07/2023,Viajes,DataCore Solutions,6104.95,Servicio externo
+G0118,P006,2023-11-28,Formacion,Neteja Integral,4654.19,Servicio externo
+G0119,P004,02-Aug-2023,Suministros,ConsultCat,2733.64,Curso formacion
+G0120,P012,21-Jun-2023,Formacion,TransFast,"$7,339.35",Mantenimiento
+G0121,p001,2023-10-16,Marketing,PR002,"6.748,23 €",Mantenimiento
+G0122,P003,2023-02-17,Formacion,Papeleria Marti,7306.37,Material oficina
+G0123,p001,2023-10-18,Material,Assessoria Puig,186.28,Mantenimiento
+G0124,p007,19/05/2024,formacion ,InfraSys,2867.81,Material oficina
+G0125,P006,02/03/2024,Marketing,Seguretat Nord,5247.20,
+G0126,P001,27/06/2023,  PERSONAL,Mobiliari Oficina,6770.37,Desplazamiento
+G0127,P010,06/05/2024,Suministros,PR004,7106.06,Material oficina
+G0128,P015,28/07/2023,Material,PR009,"174,48 €",Servicio externo
+G0129,PROY-013,,Viajes,PR013,"$5,432.43",Curso formacion
+G0130,P013,03/03/2024,Material,PR005,476.89,
+G0131,P002,2023-11-25,Viajes,PR013,3950.30,Curso formacion
+G0132,P007,2023-07-07,Marketing,Mobiliari Oficina,2180.38,
+G0133,p011,22/07/2023,Material,Mobiliari Oficina,"6.102,70 €",Material oficina
+G0134,P003,24/04/2024,  FORMACION,Seguretat Nord,4804.45,Curso formacion
+G0135,p001,2023-08-17,Personal,Neteja Integral,"4.597,09 €",Curso formacion
+G0136,P003,30/06/2023,Viajes,Impresa Digital,2433.03,Desplazamiento
+G0137, P005 ,09/07/2023,Viajes,TransFast,2691.13,
+G0138,P014,2023-07-27,Personal,Seguretat Nord,2438.46,Mantenimiento
+G0139,P004,18-Oct-2023,Suministros,EventoPro,"$3,953.51",Servicio externo
+G0140,P006,01/02/2024,Formacion,PR009,"7.978,26 €",
+G0141, P009 ,2023-05-06,Marketing,PR015,6560.78,Curso formacion
+G0142, P011 ,2024-07-10,Viajes,Viatges Catalunya,638.02,Curso formacion
+G0143,P010,2023-09-15,Material,Assessoria Puig,5627.99,Campaña difusion
+G0144,P011,13-May-2023,Marketing,PR004,4527.60,Mantenimiento
+G0145,P007,22/04/2024,Formacion,PR011,4486.05,Servicio externo
+G0146,P008,2023-08-01,Marketing,Mobiliari Oficina,2398.69,Material oficina
+G0147,P002,15/08/2023,Viajes,DataCore Solutions,826.10,Curso formacion
+G0148,P006,21/03/2023,Marketing,LogiTrans,"5.433,26 €",Mantenimiento
+G0149,P004,06-Nov-2023,Viajes,InfraSys,"5.056,59 €",Mantenimiento
+G0150,P007,22-Oct-2023,Marketing,PR001,"5.652,65 €",
+G0151,P012,,Personal,Global Office,"3.687,53 €",
+G0152,P008,,Viajes,EventoPro,4958.03,Mantenimiento
+G0153,P013,21/07/2023,Material,Global Office,4111.06,Servicio externo
+G0154,P010,2023-09-06,Personal,Neteja Integral,4461.55,Servicio externo
+G0155,P003,2023-12-27,Personal,Seguretat Nord,6530.97,Campaña difusion
+G0156,P011,2024-07-05,Marketing,Neteja Integral,4544.91,Servicio externo
+G0157,PROY-005,2023-03-21,Viajes,Impresa Digital,"4.420,32 €",Material oficina
+G0158,P005,2024-04-04,Suministros,PR018,1787.41,Mantenimiento
+G0159,p014,15/06/2023,Marketing,PR010,3540.61,
+G0160,P013,20-Jun-2023,Suministros,PR007,3453.93,
+G0161,P004,,Personal,PR007,2623.05,Desplazamiento
+G0162,P010,08/07/2023,Viajes,PR017,7354.21,
+G0163,P011,2023-06-24,Suministros,Viatges Catalunya,"3.171,97 €",Mantenimiento
+G0164,p005,2024-01-20,Viajes,Neteja Integral,"4.149,13 €",Desplazamiento
+G0165,P008,2023-09-28,Viajes,EventoPro,5593.45,
+G0166,P009,20-May-2024,Material,PR007,"$2,735.15",Campaña difusion
+G0167,P014,15/10/2023,Viajes,PR011,179.44,Servicio externo
+G0168,P008,2023-09-12,Suministros,PR001,2449.83,Desplazamiento
+G0169,P002,2023-12-05,suministros ,Impresa Digital,"5.610,56 €",Mantenimiento
+G0170,p002,,Viajes,ACME Suministros,123.83,
+G0171, P002 ,06/01/2024,Marketing,Viatges Catalunya,2541.14,Servicio externo
+G0172,P007,03/05/2024,Formacion,Viatges Catalunya,5217.66,Mantenimiento
+G0173,P004,02-Jan-2024,  MARKETING,PR005,1029.10,Desplazamiento
+G0174,P007,11/09/2023,Suministros,Viatges Catalunya,4880.37,Mantenimiento
+G0175,P001,19/11/2023,Suministros,LogiTrans,483.82,Servicio externo
+G0176,P008,07/08/2023,Marketing,Nexo Formacion,7895.72,Servicio externo
+G0177,P007,2024-06-16,Marketing,Neteja Integral,"182,68 €",Desplazamiento
+G0178,P004,07/03/2023,Viajes,PR002,3417.42,Mantenimiento
+G0179,P009,,Personal,Viatges Catalunya,3156.32,
+G0180,P011,2023-04-23,Marketing,LogiTrans,972.09,Material oficina
+G0181,P005,2024-02-09,Material,InfraSys,6274.75,Servicio externo
+G0182,p006,2023-05-21,Viajes,PR009,"2.212,25 €",Mantenimiento
+G0183,P010,09/01/2024,Personal,Global Office,"2.973,12 €",Material oficina
+G0184,p015,2023-09-08,Marketing,PR008,"3.094,69 €",
+G0185, P001 ,2023-10-23,Marketing,Neteja Integral,"4.593,71 €",Mantenimiento
+G0186,P015,05/07/2023,Viajes,InfraSys,6934.96,Desplazamiento
+G0187,P006,10/04/2023,Suministros,Assessoria Puig,5000.60,Campaña difusion
+G0188,P008,2024-02-21,  VIAJES,PR007,4355.28,Mantenimiento
+G0189,P015,2023-05-22,Marketing,EventoPro,1681.30,Curso formacion
+G0190,p008,2023-02-21,Formacion,PR005,3333.80,Curso formacion
+G0191,P012,29-Jan-2023,Marketing,Nexo Formacion,3508.11,Servicio externo
+G0192,P005,2023-07-16,Viajes,PR011,"2.212,05 €",Servicio externo
+G0193, P003 ,28-Sep-2024,Formacion,Nexo Formacion,2898.39,Curso formacion
+G0194,p005,2023-10-28,Suministros,PR009,"5.590,18 €",
+G0195, P014 ,26-Jul-2023,Suministros,Viatges Catalunya,2425.78,Servicio externo
+G0196,P001,15/09/2023,  PERSONAL,Seguretat Nord,540.27,Servicio externo
+G0197,P003,2023-08-29,Material,Mobiliari Oficina,"7.343,56 €",Material oficina
+G0198,p004,2024-05-22,Marketing,PR015,389.44,Servicio externo
+G0199,P015,29-Jul-2024,Personal,Mobiliari Oficina,2236.11,Servicio externo
+G0200,P001,2023-11-08,Marketing,ConsultCat,"2.274,22 €",Servicio externo
+G0201,P011,2024-08-06,Suministros,ConsultCat,"$2,904.94",Curso formacion
+G0202, P006 ,09-Jun-2024,  MATERIAL,EventoPro,"$7,932.67",
+G0203,P010,21/06/2023,Suministros,InfraSys,494.47,Servicio externo
+G0204,P010,2024-04-30,formacion ,Mobiliari Oficina,5917.94,Campaña difusion
+G0205,P001,,Viajes,PR012,"1.445,68 €",Material oficina
+G0206,P004,20-Dec-2023,Personal,ConsultCat,"2.759,03 €",
+G0207,P014,2023-07-24,Formacion,Tecnodata SL,6892.32,Desplazamiento
+G0208,P012,26-Jun-2023,Suministros,Mobiliari Oficina,7592.11,Curso formacion
+G0209,P011,2024-01-05,Material,PR006,"$1,824.74",Servicio externo
+G0210,P007,2023-09-07,Viajes,LogiTrans,6813.52,Campaña difusion
+G0211,P001,20/07/2023,Viajes,PR011,1168.11,Servicio externo
+G0212,P006,2023-12-05,Suministros,InfraSys,7098.90,Desplazamiento
+G0213,P004,2023-06-22,Viajes,Global Office,7754.36,Curso formacion
+G0214,p015,03-Jun-2024,Suministros,DataCore Solutions,"6.078,04 €",Curso formacion
+G0215,PROY-002,21/06/2023,Viajes,LogiTrans,"1.329,19 €",Material oficina
+G0216,P006,2024-05-20,Marketing,ACME Suministros,"855,00 €",Servicio externo
+G0217,P007,24/03/2024,  PERSONAL,PR018,"$3,173.57",Curso formacion
+G0218,p003,2023-04-04,Viajes,DataCore Solutions,"1.637,41 €",Servicio externo
+G0219,p011,2023-12-10,Suministros,Global Office,2156.78,Curso formacion
+G0220,P003,22/02/2024,Personal,Mobiliari Oficina,"$6,704.78",Servicio externo
+G0221,P013,,Formacion,Nexo Formacion,"1.858,73 €",Curso formacion
+G0222,P014,2023-11-03,Personal,PR014,"3.836,29 €",
+G0223,P012,,Personal,CloudIB,1006.24,Servicio externo
+G0224,P003,2023-09-12,Suministros,Papeleria Marti,"$1,225.63",Desplazamiento
+G0225,P015,20-Jul-2023,Viajes,Global Office,148.29,Campaña difusion
+G0226,p009,,Marketing,Nexo Formacion,"$7,403.18",Material oficina
+G0227,P013,15/07/2023,Formacion,PR018,"4.891,25 €",Desplazamiento
+G0228,P007,15-Jun-2023,Suministros,Mobiliari Oficina,2185.25,Desplazamiento
+G0229,P014,2023-07-14,  PERSONAL,LogiTrans,7795.04,
+G0230,p006,14-Oct-2023,Viajes,Neteja Integral,5940.51,
+G0231,p006,2023-03-10,Formacion,PR017,"7.040,69 €",Servicio externo
+G0232,P015,2023-12-04,Material,Tecnodata SL,2978.40,Curso formacion
+G0233,P011,21-Jun-2023,Viajes,ACME Suministros,4715.70,Servicio externo
+G0234,P014,21/06/2023,Personal,Global Office,6864.03,Mantenimiento
+G0235,P004,2023-07-02,Viajes,Neteja Integral,7296.55,Campaña difusion
+G0236,P013,23-Feb-2023,Suministros,ConsultCat,2239.26,
+G0237,P006,,Formacion,Impresa Digital,$863.38,Mantenimiento
+G0238,P014,19/08/2023,marketing ,Assessoria Puig,2248.04,Desplazamiento
+G0239,P005,03/02/2024,Formacion,LogiTrans,"2.590,71 €",Material oficina
+G0240,P011,08-Jul-2024,Suministros,LogiTrans,6537.32,Mantenimiento
+G0241,P004,2024-02-01,Material,Assessoria Puig,6771.08,Campaña difusion
+G0242,P003,2023-12-05,Personal,Nexo Formacion,7578.04,Mantenimiento
+G0243,P002,25-Sep-2023,Material,DataCore Solutions,"2.121,45 €",
+G0244,P002,2024-01-30,Personal,PR002,6946.61,Desplazamiento
+G0245, P007 ,30-Apr-2023,Viajes,Viatges Catalunya,1188.63,Servicio externo
+G0246,P013,01-Apr-2023,viajes ,TransFast,"6.101,49 €",
+G0247,P003,23-Jun-2024,Viajes,Global Office,"3.097,37 €",Servicio externo
+G0248,P012,,Marketing,PR001,2028.14,Desplazamiento
+G0249,P005,10/05/2023,Material,Nexo Formacion,7590.28,Campaña difusion
+G0250,P010,17/11/2023,Viajes,EventoPro,"2.906,04 €",
+G0251,P007,12/04/2023,  FORMACION,ConsultCat,2964.40,Material oficina
+G0252,P007,,Marketing,PR009,206.95,Curso formacion
+G0253,P008,04/08/2023,Suministros,Nexo Formacion,123.97,Material oficina
+G0254,P011,31-Jul-2024,Formacion,Impresa Digital,"5.764,19 €",Material oficina
+G0255, P013 ,14/04/2023,Personal,TransFast,2895.48,Servicio externo
+G0256,P001,22-Oct-2023,Marketing,PR016,7259.70,Mantenimiento
+G0257,p008,2023-04-08,Suministros,PR003,1887.72,Desplazamiento
+G0258, P005 ,28/10/2023,suministros ,Tecnodata SL,"5.921,39 €",
+G0259,P015,28/06/2023,Viajes,PR001,"7.642,96 €",Mantenimiento
+G0260,P002,2023-12-11,Viajes,EventoPro,3852.05,
+G0261,p003,2023-06-03,Viajes,Viatges Catalunya,"$3,887.27",Curso formacion
+G0262,P003,2024-10-25,Suministros,PR013,"7.788,88 €",Curso formacion
+G0263,PROY-002,31-Dec-2023,Suministros,Seguretat Nord,4222.30,Mantenimiento
+G0264,P010,2023-06-16,Suministros,EventoPro,2026.19,Mantenimiento
+G0265,P011,2024-03-15,Suministros,PR005,4069.26,Curso formacion
+G0266,P014,04-May-2023,formacion ,PR003,5164.37,Servicio externo
+G0267,P002,2024-01-25,Marketing,PR015,7846.33,Material oficina
+G0268,P002,2023-12-27,Formacion,Neteja Integral,5118.43,Campaña difusion
+G0269,P004,16/01/2024,viajes ,PR015,"$6,150.96",Mantenimiento
+G0270,P011,22/02/2024,Suministros,Seguretat Nord,"7.717,25 €",Campaña difusion
+G0271,P006,2023-04-30,Viajes,PR002,900.34,Servicio externo
+G0272,P002,2023-12-22,  VIAJES,Papeleria Marti,5084.26,Material oficina
+G0273,P013,,Marketing,Seguretat Nord,"4.266,40 €",Curso formacion
+G0274,P014,2023-12-05,Personal,PR016,"5.857,43 €",Curso formacion
+G0275,P011,2024-01-10,Personal,PR017,2225.09,Desplazamiento
+G0276,P008,2024-03-09,Suministros,Viatges Catalunya,4405.06,Mantenimiento
+G0277,P015,2023-12-21,Personal,Papeleria Marti,7851.62,Servicio externo
+G0278,P009,,Suministros,PR011,5695.48,
+G0279,P009,26/01/2024,  SUMINISTROS,PR014,2172.48,Desplazamiento
+G0280,P011,29/10/2023,Marketing,PR005,2901.53,Campaña difusion
+G0281,P014,23/11/2023,Suministros,PR008,2336.73,Curso formacion
+G0282,p007,2023-11-02,Viajes,PR011,7296.32,Mantenimiento
+G0283, P006 ,2023-08-01,Personal,Papeleria Marti,"998,86 €",Desplazamiento
+G0284,P009,04/01/2024,Personal,Viatges Catalunya,367.53,Campaña difusion
+G0285,P001,19-Dec-2023,Material,LogiTrans,4226.89,Campaña difusion
+G0286,P002,17/02/2024,Personal,InfraSys,"2.681,98 €",
+G0287,P010,2023-11-20,suministros ,PR016,1960.77,Campaña difusion
+G0288,P004,07/03/2023,suministros ,EventoPro,7295.12,Desplazamiento
+G0289,PROY-009,2024-09-10,Marketing,Seguretat Nord,"7.588,28 €",
+G0290, P009 ,2024-10-06,Suministros,ACME Suministros,$876.22,Mantenimiento
+G0291, P015 ,31-Jul-2024,Marketing,PR003,"632,32 €",Desplazamiento
+G0292,P009,20-Jun-2023,Material,PR008,184.28,Campaña difusion
+G0293,P001,2023-11-15,  FORMACION,PR003,6305.79,Material oficina
+G0294,P005,30/03/2024,  PERSONAL,Seguretat Nord,3158.39,Campaña difusion
+G0295,P005,2024-01-23,Suministros,Viatges Catalunya,3016.39,Campaña difusion
+G0296,p014,,Marketing,Viatges Catalunya,2472.29,Mantenimiento
+G0297,P006,16/08/2023,Formacion,PR014,"1.594,89 €",
+G0298,P010,2024-05-03,Formacion,PR002,631.50,Desplazamiento
+G0299,P002,2023-09-13,Material,PR016,7205.94,Curso formacion
+G0300,P006,21-Nov-2023,Marketing,Viatges Catalunya,2540.06,Mantenimiento
+G0301,P012,2023-06-21,Viajes,Neteja Integral,3729.64,Desplazamiento
+G0302,P008,2023-10-31,Personal,Nexo Formacion,"7.135,81 €",Mantenimiento
+G0303,P015,2023-07-30,Formacion,PR003,"$3,270.82",Material oficina
+G0304,P009,2023-12-31,viajes ,PR018,6188.55,Desplazamiento
+G0305,P003,,Formacion,CloudIB,5489.09,Servicio externo
+G0306,P008,2023-04-13,Suministros,InfraSys,"2.902,42 €",Curso formacion
+G0307,p004,19/03/2023,Material,Impresa Digital,3135.34,Material oficina
+G0308,P001,2023-11-17,suministros ,EventoPro,"4.377,58 €",Mantenimiento
+G0309,P007,2023-10-07,Material,Global Office,6547.03,
+G0310,p008,27/11/2023,suministros ,ACME Suministros,"1.244,41 €",Campaña difusion
+G0311,P012,05-Aug-2023,Suministros,Nexo Formacion,"1.725,10 €",
+G0312,P007,14/04/2023,Marketing,ConsultCat,"7.131,84 €",Servicio externo
+G0313,P005,,Suministros,PR017,6579.36,Servicio externo
+G0314, P008 ,2023-11-28,Formacion,PR016,"6.572,60 €",Mantenimiento
+G0315,P009,04-Jan-2024,Personal,PR006,"3.056,78 €",Material oficina
+G0316,P004,2023-11-09,Formacion,CloudIB,"$7,028.13",
+G0317,P002,,Suministros,TransFast,4200.25,Material oficina
+G0318,P012,2023-05-23,Formacion,Neteja Integral,6446.74,
+G0319,PROY-012,2023-06-04,Marketing,Nexo Formacion,2301.97,Curso formacion
+G0320,P005,,marketing ,PR001,1683.08,Curso formacion
+G0321,P006,01/05/2023,Formacion,Viatges Catalunya,"2.956,87 €",Mantenimiento
+G0322,P007,23-Apr-2024,Formacion,Papeleria Marti,3895.89,Campaña difusion
+G0323,P006,2024-02-23,Suministros,PR005,"7.596,50 €",Campaña difusion
+G0324,P007,2024-05-09,Viajes,PR011,"92,06 €",Servicio externo
+G0325,PROY-008,25-Nov-2023,Suministros,Neteja Integral,3105.39,Campaña difusion
+G0326,P011,2024-08-01,Suministros,PR010,"3.980,23 €",
+G0327,P011,,Formacion,LogiTrans,"1.397,39 €",Servicio externo
+G0328,PROY-011,15-Feb-2023,Viajes,InfraSys,"$4,709.34",Mantenimiento
+G0329,P012,,Material,Global Office,"7.708,14 €",Campaña difusion
+G0330,PROY-004,05-Oct-2023,Marketing,Mobiliari Oficina,"2.752,73 €",Campaña difusion
+G0331,P005,,Material,Impresa Digital,7691.85,Curso formacion
+G0332,p015,2023-06-10,Suministros,TransFast,5624.35,Curso formacion
+G0333,P006,23/06/2024,Suministros,Assessoria Puig,"$2,768.84",Servicio externo
+G0334,P008,01/07/2023,Personal,DataCore Solutions,"4.017,04 €",Mantenimiento
+G0335, P004 ,06/05/2024,Personal,Impresa Digital,"6.242,56 €",Material oficina
+G0336,P011,03/07/2024,Formacion,PR001,2557.56,Campaña difusion
+G0337,P014,,Formacion,TransFast,"$1,069.56",Curso formacion
+G0338,P008,2023-10-25,Marketing,Tecnodata SL,3707.56,Material oficina
+G0339,P011,2023-09-18,formacion ,Mobiliari Oficina,2191.80,Desplazamiento
+G0340,P006,2023-07-19,Viajes,TransFast,"2.273,05 €",Servicio externo
+G0341,P010,2024-02-08,Viajes,PR008,1608.70,Mantenimiento
+G0342,P003,2024-06-06,Formacion,ACME Suministros,4295.16,Curso formacion
+G0343,p005,11/07/2023,Personal,PR018,3838.49,Curso formacion
+G0344,P012,2023-04-03,Marketing,Impresa Digital,2841.17,Campaña difusion
+G0345,P004,07-Dec-2023,Viajes,Assessoria Puig,6209.22,Material oficina
+G0346,P007,2024-02-11,Material,LogiTrans,3403.44,Curso formacion
+G0347, P014 ,17-Mar-2023,Material,Global Office,3193.87,
+G0348,P014,13/08/2023,suministros ,PR017,2050.59,Mantenimiento
+G0349,p002,2023-09-19,Marketing,InfraSys,259.60,
+G0350,p002,2023-07-27,Personal,Impresa Digital,"2.016,80 €",Mantenimiento
+G0351,p003,2023-06-22,Material,PR017,6920.72,
+G0352,P009,2024-01-12,Formacion,Assessoria Puig,6003.85,Curso formacion
+G0353,P009,06/10/2024,material ,PR010,2115.47,Material oficina
+G0354,P009,2023-08-26,Viajes,DataCore Solutions,2431.90,
+G0355,P005,04/01/2024,Viajes,PR008,"3.188,28 €",Mantenimiento
+G0356,p011,2024-03-20,Formacion,Mobiliari Oficina,6470.22,Desplazamiento
+G0357,P011,12/08/2024,Suministros,Impresa Digital,3649.50,Curso formacion
+G0358,P004,29/07/2023,Material,ACME Suministros,2190.10,Mantenimiento
+G0359,P001,02-Aug-2023,Viajes,Global Office,7983.81,
+G0360,P001,27/08/2023,Marketing,PR003,"4.368,38 €",
+G0361,P005,16/09/2023,Viajes,ACME Suministros,2014.94,Servicio externo
+G0362,P008,02-Feb-2024,Material,Nexo Formacion,"7.492,91 €",Mantenimiento
+G0363,PROY-001,2023-12-11,Marketing,Assessoria Puig,"1.781,42 €",Mantenimiento
+G0364,PROY-007,16/09/2023,Marketing,ACME Suministros,"$7,752.24",Mantenimiento
+G0365,p008,09/01/2024,formacion ,Viatges Catalunya,7758.73,Material oficina
+G0366,P001,03/09/2023,Formacion,PR005,6065.75,Curso formacion
+G0367,P012,26/02/2023,Viajes,ACME Suministros,"$5,667.68",Campaña difusion
+G0368,P012,13-May-2023,Formacion,Papeleria Marti,"$7,320.07",Material oficina
+G0369,PROY-009,14-Sep-2023,Suministros,Seguretat Nord,5882.58,Campaña difusion
+G0370,p014,2023-08-14,Personal,ConsultCat,4216.35,Campaña difusion
+G0371,P003,27/10/2024,Marketing,LogiTrans,398.03,Servicio externo
+G0372, P014 ,25/02/2023,Viajes,Papeleria Marti,"$5,280.47",Mantenimiento
+G0373,P010,03/07/2023,Personal,Tecnodata SL,5263.21,
+G0374,P002,2024-01-29,Suministros,Tecnodata SL,513.49,Campaña difusion
+G0375,p001,08/12/2023,Marketing,PR003,"$5,815.12",Servicio externo
+G0376,P004,,Suministros,ConsultCat,888.84,Desplazamiento
+G0377, P011 ,29/05/2024,Material,PR014,"$5,277.38",Campaña difusion
+G0378,P008,2023-07-21,Suministros,EventoPro,3473.18,Campaña difusion
+G0379,P004,2023-11-30,Viajes,Assessoria Puig,3206.87,Desplazamiento
+G0380,P010,02/03/2023,Personal,CloudIB,"6.852,98 €",
+G0381,P012,,Marketing,PR009,350.00,Servicio externo
+G0382,P005,08/09/2023,Personal,ConsultCat,5887.41,
+G0383,P008,,Formacion,PR016,"5.155,92 €",
+G0384,P010,05-Sep-2023,Viajes,PR003,3361.35,
+G0385,P013,15/06/2023,Material,ACME Suministros,"4.342,44 €",Campaña difusion
+G0386,P012,05-Mar-2023,Formacion,Viatges Catalunya,"4.623,28 €",Curso formacion
+G0387,p005,,viajes ,Viatges Catalunya,3218.29,Mantenimiento
+G0388,P003,2023-06-26,Formacion,TransFast,"4.217,77 €",Desplazamiento
+G0389,P013,27/09/2023,Material,EventoPro,2819.05,Campaña difusion
+G0390,P011,2023-03-11,Formacion,LogiTrans,"1.209,26 €",
+G0391,P004,28/05/2023,Personal,DataCore Solutions,7594.08,
+G0392,P014,06-Jul-2023,Material,ACME Suministros,"$1,711.63",Servicio externo
+G0393,P009,2024-09-25,Suministros,Impresa Digital,$196.19,Mantenimiento
+G0394,PROY-009,2023-05-23,Marketing,Impresa Digital,3746.44,Material oficina
+G0395,P007,06-Mar-2024,Material,Impresa Digital,"5.212,82 €",Curso formacion
+G0396,P009,19/07/2023,Viajes,EventoPro,"5.714,13 €",Campaña difusion
+G0397, P005 ,22-Aug-2023,Suministros,TransFast,2453.49,Campaña difusion
+G0398,P005,2023-04-05,Formacion,PR009,1843.38,Curso formacion
+G0399,P011,2023-07-05,Suministros,PR003,"1.858,05 €",Servicio externo
+G0400,p007,2023-09-09,Suministros,EventoPro,6410.84,Desplazamiento
+G0401,P012,2023-07-07,Suministros,PR017,7467.59,Desplazamiento
+G0402,P002,2023-08-03,Viajes,InfraSys,7691.51,Mantenimiento
+G0403,p015,17/02/2024,Formacion,PR005,4954.72,Campaña difusion
+G0404,p004,17/12/2023,Personal,ConsultCat,4043.48,Mantenimiento
+G0405,P011,03/03/2024,Marketing,PR006,7752.08,Curso formacion
+G0406,p004,2024-03-01,Formacion,PR007,3945.05,Curso formacion
+G0407,p015,2024-01-20,Material,Neteja Integral,3183.50,Campaña difusion
+G0408,P010,23/11/2023,Viajes,CloudIB,387.21,Campaña difusion
+G0409,P009,2024-05-18,Material,Tecnodata SL,7080.96,Desplazamiento
+G0410,P008,2023-04-17,Viajes,Neteja Integral,6647.65,Mantenimiento
+G0411,P009,2023-08-02,viajes ,PR006,248.05,Mantenimiento
+G0412,P015,2023-12-05,Personal,Seguretat Nord,"5.761,08 €",Material oficina
+G0413,P012,2023-05-03,Formacion,DataCore Solutions,7600.54,Curso formacion
+G0414,P001,2023-12-17,  PERSONAL,PR006,5710.78,Desplazamiento
+G0415, P012 ,2023-07-23,Marketing,Seguretat Nord,"4.999,35 €",Curso formacion
+G0416,P008,04-Oct-2023,Suministros,PR018,"3.310,70 €",Campaña difusion
+G0417,P001,2023-08-05,  PERSONAL,Assessoria Puig,"5.243,55 €",
+G0418,p001,21/11/2023,Personal,LogiTrans,5393.12,Mantenimiento
+G0419,P012,,Marketing,Assessoria Puig,6159.67,Curso formacion
+G0420,p014,15-Mar-2023,material ,PR014,"3.339,38 €",Servicio externo
+G0421,P010,,Suministros,Nexo Formacion,7474.44,Desplazamiento
+G0422,P007,2024-02-08,Formacion,EventoPro,"$4,522.94",Mantenimiento
+G0423, P008 ,01/10/2023,  MARKETING,PR006,"5.022,41 €",
+G0424,P004,,Marketing,Neteja Integral,5142.92,Desplazamiento
+G0425,P013,2023-03-25,material ,LogiTrans,5808.95,Material oficina
+G0426,P014,2023-05-09,Marketing,Papeleria Marti,5182.94,Mantenimiento
+G0427,P008,2023-10-23,formacion ,EventoPro,5813.47,Campaña difusion
+G0428,P001,27-Jul-2023,Material,PR011,6733.88,Curso formacion
+G0429,P011,,Material,InfraSys,5656.87,Material oficina
+G0430, P005 ,02-Oct-2023,Personal,Global Office,"4.224,55 €",Desplazamiento
+G0431,P013,10/03/2023,Formacion,PR007,1274.92,Curso formacion
+G0432,p012,2023-05-22,Formacion,PR010,"5.429,90 €",Mantenimiento
+G0433,P001,29/09/2023,Suministros,PR013,6792.59,Desplazamiento
+G0434,P008,14-Feb-2023,Material,Nexo Formacion,"5.128,86 €",Servicio externo
+G0435,P004,2023-07-11,personal ,Impresa Digital,171.29,Campaña difusion
+G0436,P002,17/09/2023,Material,Assessoria Puig,"4.613,96 €",Desplazamiento
+G0437,p010,14-Aug-2023,Marketing,Assessoria Puig,"3.099,62 €",Curso formacion
+G0438,P003,2024-10-10,Suministros,Seguretat Nord,"6.483,93 €",
+G0439,P013,2023-10-15,Material,Viatges Catalunya,5696.22,Servicio externo
+G0440,P004,2023-04-29,Material,PR009,"3.653,60 €",Curso formacion
+G0441, P002 ,2023-11-30,Personal,TransFast,4088.20,Mantenimiento
+G0442,p013,14-Apr-2023,Formacion,EventoPro,3336.86,Campaña difusion
+G0443, P003 ,2024-06-15,Viajes,Mobiliari Oficina,4559.33,Mantenimiento
+G0444,P004,2023-05-14,Formacion,PR003,4462.95,Servicio externo
+G0445,P005,,Material,Global Office,3979.65,Material oficina
+G0446,P004,2024-04-08,Personal,PR005,"3.651,15 €",Campaña difusion
+G0447,P010,08/10/2023,Suministros,Papeleria Marti,2471.17,Curso formacion
+G0448,P012,,Material,Global Office,546.16,Material oficina
+G0449,P001,2023-12-01,Personal,PR018,"$3,482.14",Mantenimiento
+G0450,P006,2024-02-07,Personal,Mobiliari Oficina,4465.60,Desplazamiento
+G0451,P014,10/09/2023,  SUMINISTROS,Viatges Catalunya,5784.65,Curso formacion
+G0452,P003,05-May-2023,Formacion,Viatges Catalunya,7445.97,Curso formacion
+G0453,P009,16/06/2024,Marketing,PR018,4644.61,Servicio externo
+G0454,P012,16-May-2023,Formacion,Impresa Digital,3891.98,Campaña difusion
+G0455,P008,2024-01-10,Material,Global Office,"3.746,24 €",Campaña difusion
+G0456,P002,2023-10-07,Formacion,TransFast,6394.88,Material oficina
+G0457,P015,,Suministros,PR018,2685.54,
+G0458,P005,2023-07-31,Formacion,InfraSys,2120.52,Campaña difusion
+G0459,PROY-003,2024-09-16,  VIAJES,Tecnodata SL,4069.49,Desplazamiento
+G0460,PROY-005,2023-05-11,Formacion,Impresa Digital,5924.79,Desplazamiento
+G0461, P013 ,19/05/2023,Marketing,PR009,"2.775,64 €",Servicio externo
+G0462,P010,17-Apr-2024,Suministros,PR005,3549.47,Servicio externo
+G0463,PROY-010,2024-03-03,viajes ,DataCore Solutions,2445.87,
+G0464,P015,08-Nov-2024,  VIAJES,ConsultCat,7421.42,Mantenimiento
+G0465,P006,2023-02-23,Suministros,PR004,6873.93,Desplazamiento
+G0466,P013,2023-04-10,Suministros,Impresa Digital,5391.52,Campaña difusion
+G0467,P006,2023-07-15,Marketing,EventoPro,5499.72,Mantenimiento
+G0468,P005,11/07/2023,Personal,Papeleria Marti,7606.39,Mantenimiento
+G0469,P002,2023-07-18,Personal,Viatges Catalunya,7173.21,Desplazamiento
+G0470,P005,30/10/2023,Suministros,Global Office,6170.55,Servicio externo
+G0471,P013,28-Mar-2023,  MATERIAL,PR009,601.72,Servicio externo
+G0472,p010,,Formacion,InfraSys,5164.54,Mantenimiento
+G0473,P005,26/04/2023,Viajes,Tecnodata SL,1233.39,Material oficina
+G0474,P011,20-Mar-2024,Suministros,Impresa Digital,3950.90,
+G0475,p012,2023-07-26,Viajes,Global Office,"$1,013.57",Desplazamiento
+G0476,P006,2023-11-18,Material,Mobiliari Oficina,689.63,
+G0477,p005,30-Jan-2024,suministros ,Papeleria Marti,898.81,Curso formacion
+G0478, P002 ,2024-01-14,Viajes,Papeleria Marti,3140.70,Mantenimiento
+G0479,P005,2023-11-15,  MATERIAL,PR018,"6.312,84 €",Material oficina
+G0480,P004,2024-04-03,formacion ,CloudIB,622.67,Curso formacion
+G0481,P011,06/03/2023,Marketing,PR016,"1.419,38 €",Desplazamiento
+G0482,P014,30/03/2023,Marketing,Seguretat Nord,4002.29,Servicio externo
+G0483,P002,2023-09-15,Marketing,Neteja Integral,"$7,808.03",Servicio externo
+G0484,P006,18/08/2023,  VIAJES,Tecnodata SL,"2.990,92 €",Servicio externo
+G0485,P015,2023-06-23,Marketing,Viatges Catalunya,"7.043,03 €",Material oficina
+G0486,P003,2023-05-10,Personal,LogiTrans,"1.187,55 €",Curso formacion
+G0487,p007,03/08/2023,Marketing,InfraSys,5036.17,Desplazamiento
+G0488,p007,,Material,Assessoria Puig,"$7,894.92",Curso formacion
+G0489, P013 ,2024-01-05,Viajes,Papeleria Marti,"4.005,24 €",Material oficina
+G0490,P001,16-Nov-2023,Viajes,DataCore Solutions,394.37,Campaña difusion
+G0491,p003,2023-07-19,Formacion,ACME Suministros,4659.11,Mantenimiento
+G0492,P011,14/01/2024,Personal,PR008,"3.035,48 €",Curso formacion
+G0493,p010,2023-10-28,Viajes,PR002,3019.21,Servicio externo
+G0494,p011,2024-02-17,  PERSONAL,Impresa Digital,3751.00,
+G0495,P006,2023-08-25,Personal,LogiTrans,"$4,646.07",Servicio externo
+G0496,P002,,Material,CloudIB,165.31,
+G0497, P004 ,2023-06-21,Formacion,EventoPro,7191.10,Material oficina
+G0498,P001,02-Oct-2023,Marketing,CloudIB,"3.646,91 €",Campaña difusion
+G0499,p013,25/02/2023,Marketing,PR014,176.64,Servicio externo
+G0500,P012,05/05/2023,Personal,PR001,6329.38,Curso formacion
+G0501,p012,2023-06-19,Marketing,PR001,2407.89,Mantenimiento
+G0502,p010,2023-11-26,Marketing,PR007,4142.16,Desplazamiento
+G0503,P015,04/07/2023,Suministros,Nexo Formacion,"4.492,38 €",Mantenimiento
+G0504, P013 ,03/06/2023,Formacion,PR005,6975.49,
+G0505,P012,,Marketing,ConsultCat,553.78,Curso formacion
+G0506,P009,2024-09-29,Viajes,Nexo Formacion,4986.56,Mantenimiento
+G0507,P013,03/07/2024,Personal,Global Office,2342.56,Material oficina
+G0508,P003,2023-11-17,Suministros,Nexo Formacion,230.39,Mantenimiento
+G0509,P009,2023-08-22,  MARKETING,TransFast,6425.81,Campaña difusion
+G0510,P011,2024-01-24,Suministros,Neteja Integral,5590.07,Curso formacion
+G0511,P008,2023-06-26,Material,PR005,"6.169,51 €",Desplazamiento
+G0512, P005 ,,Personal,InfraSys,5558.23,Servicio externo
+G0513,P003,09/10/2023,personal ,Nexo Formacion,5671.72,Desplazamiento
+G0514, P003 ,24-Feb-2024,Viajes,Seguretat Nord,7452.00,Curso formacion
+G0515,P015,2024-04-04,Suministros,Viatges Catalunya,2399.68,
+G0516,P010,2024-01-29,Marketing,PR005,5866.54,Servicio externo
+G0517,P011,2024-09-01,Marketing,Nexo Formacion,2644.61,Servicio externo
+G0518,P010,18/11/2023,Viajes,PR008,7663.11,Curso formacion
+G0519,P004,24/10/2023,Viajes,EventoPro,1226.17,Desplazamiento
+G0520,P007,2023-10-10,Marketing,ACME Suministros,1764.78,Mantenimiento
+G0521,P007,2024-05-18,Viajes,Seguretat Nord,"$1,159.56",Material oficina
+G0522,P003,2023-09-08,Formacion,LogiTrans,753.16,Desplazamiento
+G0523,P007,2023-07-01,viajes ,Assessoria Puig,3950.16,Desplazamiento
+G0524,P014,05/12/2023,Personal,LogiTrans,2138.28,
+G0525,P011,12-Jun-2024,Suministros,Nexo Formacion,"5.176,05 €",
+G0526,P005,12-Nov-2023,Material,Global Office,5042.57,Mantenimiento
+G0527,P014,2023-04-11,  MARKETING,DataCore Solutions,3715.30,Desplazamiento
+G0528,P003,2023-04-03,Material,Impresa Digital,"$7,493.72",
+G0529, P011 ,21-Aug-2023,Suministros,Nexo Formacion,"6.409,02 €",Mantenimiento
+G0530,P012,10/04/2023,material ,Nexo Formacion,3904.95,Servicio externo
+G0531,P002,2023-09-23,Suministros,Viatges Catalunya,"$6,659.76",Campaña difusion
+G0532,P012,29/05/2023,Marketing,Nexo Formacion,2527.01,
+G0533,P008,2023-11-23,marketing ,PR017,"6.861,68 €",Servicio externo
+G0534,p005,2023-05-08,Marketing,Papeleria Marti,199.51,Curso formacion
+G0535,P001,,Material,Nexo Formacion,394.09,Material oficina
+G0536, P013 ,2023-04-09,  MATERIAL,PR004,1207.18,Desplazamiento
+G0537,P010,2023-08-19,  FORMACION,DataCore Solutions,6565.71,Campaña difusion
+G0538, P004 ,2024-02-16,  SUMINISTROS,PR007,"$1,751.42",Mantenimiento
+G0539,P008,28/07/2023,Viajes,InfraSys,"$3,421.53",Curso formacion
+G0540,P002,11-Nov-2023,Material,Nexo Formacion,"4.479,20 €",Desplazamiento
+G0541,P008,22-Mar-2023,Viajes,Mobiliari Oficina,1845.69,
+G0542,P007,2023-07-08,Marketing,PR003,7989.85,Material oficina
+G0543,p007,13/11/2023,Formacion,CloudIB,7821.69,Servicio externo
+G0544,P002,2023-12-07,Viajes,Papeleria Marti,2264.22,Campaña difusion
+G0545,P010,2023-07-11,Formacion,Mobiliari Oficina,2267.18,Material oficina
+G0546,P002,10/10/2023,Marketing,TransFast,"4.010,17 €",Servicio externo
+G0547,P007,06/02/2024,Formacion,EventoPro,"6.352,21 €",Mantenimiento
+G0548,P008,2023-09-30,Marketing,CloudIB,7926.16,Material oficina
+G0549,P007,19/11/2023,Suministros,PR011,2459.20,Curso formacion
+G0550,P007,10/06/2023,Suministros,PR010,"$4,452.58",Curso formacion
+G0551,P008,05-Nov-2023,Formacion,InfraSys,5428.08,Desplazamiento
+G0552,p006,15-Mar-2023,Formacion,ACME Suministros,263.85,Desplazamiento
+G0553,P007,22-May-2023,Personal,Neteja Integral,1915.25,Material oficina
+G0554, P015 ,,Suministros,LogiTrans,4565.99,Desplazamiento
+G0555,P001,29-Nov-2023,Formacion,TransFast,826.92,Mantenimiento
+G0556,P011,2023-09-13,material ,EventoPro,3516.13,
+G0557,PROY-013,29/03/2023,Personal,Assessoria Puig,5015.35,Mantenimiento
+G0558,PROY-014,,Viajes,Nexo Formacion,1717.43,Mantenimiento
+G0559,P014,,viajes ,PR017,4147.19,Campaña difusion
+G0560,P003,27/02/2023,Suministros,PR017,"7.507,92 €",Mantenimiento
+G0561,P009,28/12/2024,  VIAJES,PR014,1246.26,Desplazamiento
+G0562,P014,19/09/2023,viajes ,Neteja Integral,"2.332,00 €",Mantenimiento
+G0563,p010,22/06/2023,Material,Mobiliari Oficina,"$3,740.07",Curso formacion
+G0564,PROY-007,28/02/2024,Material,Tecnodata SL,"5.286,43 €",
+G0565,p001,2023-12-05,Material,PR016,6944.02,Curso formacion
+G0566,P015,2024-05-19,Formacion,Global Office,"$7,466.84",
+G0567,P010,24/03/2024,material ,CloudIB,4695.39,Mantenimiento
+G0568,p012,09/03/2023,viajes ,Neteja Integral,4736.37,Desplazamiento
+G0569,P012,05/02/2023,personal ,EventoPro,5739.59,Material oficina
+G0570,P011,22/03/2023,Material,Tecnodata SL,5129.65,
+G0571,P011,19-Jun-2023,Viajes,PR018,7423.68,Desplazamiento
+G0572,P002,2023-10-02,Suministros,LogiTrans,"3.280,00 €",
+G0573,P002,10-Feb-2024,Marketing,PR016,6603.99,Campaña difusion
+G0574,P002,2023-12-01,Marketing,Neteja Integral,6107.70,Servicio externo
+G0575, P011 ,14-May-2024,Marketing,Viatges Catalunya,"$1,304.69",
+G0576,P014,16-Apr-2023,Material,PR014,"$1,429.16",Desplazamiento
+G0577,P013,13-Jul-2023,Formacion,Papeleria Marti,1834.67,Campaña difusion
+G0578, P011 ,2023-10-07,Viajes,PR003,"4.823,12 €",Desplazamiento
+G0579,P003,2024-09-10,Suministros,Nexo Formacion,"3.978,48 €",Servicio externo
+G0580,P004,01/05/2024,Formacion,Impresa Digital,1763.75,Mantenimiento
+G0581,P011,27/08/2023,Personal,Neteja Integral,4960.56,Desplazamiento
+G0582,P010,2024-02-07,Viajes,Seguretat Nord,5510.48,Mantenimiento
+G0583,P007,13/04/2024,Viajes,Impresa Digital,7270.40,Mantenimiento
+G0584,P013,22-Dec-2023,Suministros,Tecnodata SL,2998.66,Campaña difusion
+G0585,P001,2023-10-30,Personal,InfraSys,762.70,Curso formacion
+G0586,P003,01-Nov-2023,Material,Nexo Formacion,5995.20,Desplazamiento
+G0587,P015,06/02/2024,Viajes,Impresa Digital,"6.121,22 €",
+G0588,p015,05/08/2024,Personal,Tecnodata SL,5662.40,Curso formacion
+G0589,P001,25-Sep-2023,Suministros,PR012,"1.033,05 €",
+G0590,P005,,Personal,PR006,4689.20,Campaña difusion
+G0591,p013,2023-12-08,Material,InfraSys,256.40,Mantenimiento
+G0592,P002,2023-12-22,Marketing,DataCore Solutions,5676.27,Mantenimiento
+G0593,p005,2024-01-03,Suministros,ACME Suministros,7998.58,
+G0594,P010,29/04/2023,Suministros,PR007,612.26,Curso formacion
+G0595,P002,2023-12-25,  PERSONAL,Impresa Digital,"6.246,97 €",
+G0596,P011,2023-07-22,Suministros,Nexo Formacion,4847.93,Material oficina
+G0597,P014,16-Aug-2023,Formacion,CloudIB,6064.10,Campaña difusion
+G0598,P003,2024-04-27,Suministros,Neteja Integral,"5.505,58 €",Curso formacion
+G0599,P009,12/01/2025,Material,CloudIB,"1.231,42 €",Desplazamiento
+G0600,P014,,Formacion,CloudIB,905.68,Material oficina
+G0051,P002,,Viajes,Assessoria Puig,396.10,Desplazamiento
+G0201,P011,2024-08-06,Suministros,ConsultCat,"$2,904.94",Curso formacion

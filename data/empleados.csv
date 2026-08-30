@@ -1,0 +1,48 @@
+id_empleado,nombre,departamento,id_proyecto_asignado,coste_mensual
+E001,Judit Bosch,Comunicacion,P015,2845.38
+E002,Xavi Serra,Administracion,P002,"$3,601.14"
+E003,Toni Camps,Comunicacion,,2309.09
+E004,Nuria Fabra,Direccion,P005,"2.258,54 €"
+E005,Oriol Riera,Direccion,P012,"2.875,62 €"
+E006,Xavi Roig,Operaciones,P005,3128.34
+E007,Judit Bosch,Comunicacion,P008,"2.089,57 €"
+E008,Laia Bosch,Administracion,P012,"$4,143.86"
+E009,Xavi Puig,,P006,"3.081,92 €"
+E010,Marc Bosch,Comunicacion,P003,"2.046,21 €"
+E011,Xavi Riera,Operaciones,P003,"3.868,14 €"
+E012,Laia Camps,Operaciones,,"$2,158.07"
+E013,Xavi Puig,Administracion,P013,3284.20
+E014,Oriol Riera,Operaciones,P010,3290.47
+E015,Judit Puig,Administracion,P005,"2.217,15 €"
+E016,Marc Camps,Operaciones,P008,3496.69
+E017,Clara Puig,Administracion,P013,"3.729,37 €"
+E018,Laia Bosch,Administracion,P015,1943.13
+E019,Meritxell Fabra,Operaciones,P012,"$2,453.39"
+E020,Clara Puig,Direccion,,"2.400,88 €"
+E021,Toni Soler,Comunicacion,P013,3363.62
+E022,Jordi Camps,Operaciones,P008,3408.32
+E023,Nuria Camps,Operaciones,P007,2891.58
+E024,Nuria Puig,Operaciones,P014,3102.22
+E025,Elena Bosch,Comunicacion,P008,"$2,288.54"
+E026,Ferran Fabra,Operaciones,P008,"2.374,31 €"
+E027,Sergi Soler,Direccion,P004,"2.907,47 €"
+E028,Alba Vidal,Operaciones,P005,3803.34
+E029,Elena Riera,Direccion,P004,3910.38
+E030,Xavi Camps,,P009,3542.52
+E031,Meritxell Riera,Administracion,P008,3104.23
+E032,Nuria Roig,Administracion,P004,2563.62
+E033,Ferran Camps,Operaciones,P013,"2.988,79 €"
+E034,Sergi Serra,,P008,2145.97
+E035,Jordi Puig,Operaciones,P005,3359.61
+E036,Alba Bosch,Operaciones,P011,"3.893,72 €"
+E037,Laia Roig,Comunicacion,P012,"3.489,34 €"
+E038,Jordi Fabra,Investigacion,,"2.699,62 €"
+E039,Sergi Camps,Direccion,P003,3890.02
+E040,Elena Riera,Direccion,P008,3400.42
+E041,Clara Fabra,Direccion,P008,2517.97
+E042,Judit Fabra,Operaciones,P004,2055.97
+E043,Nuria Fabra,Comunicacion,,1819.44
+E044,Bernat Soler,Direccion,P014,3717.26
+E045,Nuria Roig,Administracion,P011,"3.434,05 €"
+E004,Nuria Fabra,Direccion,P005,"2.258,54 €"
+E011,Xavi Riera,Operaciones,P003,"3.868,14 €"

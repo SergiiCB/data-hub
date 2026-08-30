@@ -1,0 +1,16 @@
+id_proyecto,nombre,departamento,responsable,fecha_inicio,fecha_fin,estado
+P001,Proyecto Vector 1,Administracion,Carles Roig,2023-06-04,2023-12-26,Activo
+P002,Proyecto Orion 2,Investigacion,Marta Soler,2023-06-04,2024-02-28,Activo
+P003,Proyecto Atlas 3,Direccion,Carles Roig,2023-02-08,2025-01-05,En pausa
+P004,Proyecto Atlas 4,Administracion,Nuria Camps,2023-02-15,2024-05-24,Finalizado
+P005,Proyecto Prisma 5,Investigacion,Joan Puig,2023-03-05,2024-04-08,En pausa
+P006,Proyecto Vector 6,Investigacion,Pol Riera,2023-01-12,2024-06-27,Activo
+P007,Proyecto Prisma 7,Direccion,Carles Roig,2023-04-03,2024-07-26,Activo
+P008,Proyecto Vector 8,Investigacion,Carles Roig,2023-01-22,2024-03-10,Activo
+P009,Proyecto Prisma 9,Administracion,David Serra,2023-04-09,2025-01-12,Finalizado
+P010,Proyecto Nexus 10,Direccion,Laura Vidal,2023-02-22,2024-05-20,Activo
+P011,Proyecto Vector 11,Direccion,Carles Roig,2023-02-15,2024-09-05,Finalizado
+P012,Proyecto Prisma 12,Operaciones,Anna Fabra,2023-01-08,2023-08-08,Activo
+P013,Proyecto Aurora 13,Operaciones,Nuria Camps,2023-02-19,2024-07-05,En pausa
+P014,Proyecto Aurora 14,Direccion,Anna Fabra,2023-02-09,2023-12-28,En pausa
+P015,Proyecto Aurora 15,Administracion,Pol Riera,2023-05-13,2024-11-13,Activo

@@ -1,0 +1,19 @@
+id_proveedor,nombre,categoria_servicio
+PR001,Acme suministros,Material
+PR002,Tecnodata sl,Formacion
+PR003,Global office,Tecnologia
+PR004,Nexo formacion,Transporte
+PR005,Viatges catalunya,Formacion
+PR006,Infrasys,Material
+PR007,Papeleria marti,Tecnologia
+PR008,Consultcat,Formacion
+PR009,Impresa digital,Material
+PR010,Logitrans,Transporte
+PR011,Eventopro,Transporte
+PR012,Datacore solutions,Material
+PR013,Mobiliari oficina,Transporte
+PR014,Neteja integral,Formacion
+PR015,Seguretat nord,Transporte
+PR016,Transfast,Servicios
+PR017,Cloudib,Transporte
+PR018,Assessoria puig,Servicios

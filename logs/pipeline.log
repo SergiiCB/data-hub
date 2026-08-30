@@ -1,0 +1,20 @@
+2026-08-22 17:39:32,901 [INFO] main: === Iniciando pipeline ETL ===
+2026-08-22 17:39:32,901 [INFO] main: --- EXTRACT ---
+2026-08-22 17:39:32,903 [INFO] extract.extract: Extraído proyectos.csv: 15 filas, 7 columnas
+2026-08-22 17:39:32,903 [INFO] extract.extract: Extraído presupuestos.csv: 93 filas, 4 columnas
+2026-08-22 17:39:32,904 [INFO] extract.extract: Extraído gastos.csv: 602 filas, 7 columnas
+2026-08-22 17:39:32,905 [INFO] extract.extract: Extraído empleados.csv: 47 filas, 5 columnas
+2026-08-22 17:39:32,905 [INFO] extract.extract: Extraído proveedores.csv: 18 filas, 3 columnas
+2026-08-22 17:39:32,906 [INFO] main: --- TRANSFORM ---
+2026-08-22 17:39:32,939 [INFO] main: --- VALIDATE ---
+2026-08-22 17:39:32,942 [INFO] validate.validate: Gastos: 544 validos, 56 invalidos
+2026-08-22 17:39:32,943 [INFO] validate.validate: Presupuestos: 93 validos, 0 invalidos
+2026-08-22 17:39:32,945 [INFO] validate.validate: Empleados: 45 validos, 0 invalidos
+2026-08-22 17:39:32,945 [INFO] main: --- LOAD ---
+2026-08-22 17:39:32,947 [INFO] load.load: Guardado data/processed/proyectos.csv: 15 filas
+2026-08-22 17:39:32,947 [INFO] load.load: Guardado data/processed/proveedores.csv: 18 filas
+2026-08-22 17:39:32,948 [INFO] load.load: Guardado data/processed/presupuestos.csv: 93 filas
+2026-08-22 17:39:32,949 [INFO] load.load: Guardado data/processed/gastos.csv: 544 filas
+2026-08-22 17:39:32,950 [WARNING] load.load: Guardado logs/validation_errors/gastos_errores.csv: 56 filas con errores
+2026-08-22 17:39:32,950 [INFO] load.load: Guardado data/processed/empleados.csv: 45 filas
+2026-08-22 17:39:32,950 [INFO] main: === Pipeline finalizado correctamente ===
