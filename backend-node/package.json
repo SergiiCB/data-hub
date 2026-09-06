@@ -1,0 +1,13 @@
+{
+  "name": "backend-node",
+  "version": "1.0.0",
+  "description": "Servidor Express de ejemplo que consume la API de FastAPI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

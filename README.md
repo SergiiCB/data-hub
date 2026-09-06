@@ -13,15 +13,17 @@ CSV (ERP / RRHH / Excel / API simulados)
         ↓
      PostgreSQL (modelo estrella: dimensiones + hechos)
         ↓
-   ┌────────────┴────────────┐
-   ↓                         ↓
-Tableau/Power BI         API (FastAPI)
-(dashboards)              ↓
-                        Redis (caché) — pendiente
-                          ↓
-                        Node.js — pendiente
-                          ↓
-                        React — pendiente
+   ┌────────────┴─────────────┐
+   ↓                          ↓
+Tableau Desktop          API FastAPI (puerto 8000)
+(dashboards)                   ↓
+                             Redis (cache, TTL 60s)
+                                ↓
+                          Node/Express (puerto 4000)
+                                ↓
+                          React + Vite (puerto 5173)
+                                ↓
+                          Dashboard web
 ```
 
 ## Estado del proyecto
@@ -36,9 +38,9 @@ Tableau/Power BI         API (FastAPI)
 | 5 | Vistas SQL de reporting | ✅ Completada |
 | 6 | Dashboard en Tableau Desktop | 🔄 En curso |
 | 7 | API REST con FastAPI | ✅ Completada |
-| 8 | Redis (caché) | ⏳ Pendiente |
-| 9 | Node.js | ⏳ Pendiente |
-| 10 | React | ⏳ Pendiente |
+| 8 | Redis (cache en el endpoint /summary) | ✅ Completada |
+| 9 | Backend Node/Express (consume la API FastAPI) | ✅ Completada |
+| 10 | Frontend React (dashboard con KPIs y filtros) | 🔄 En curso |
 | 11 | Integración completa | ⏳ Pendiente |
 | 12 | Docker | ⏳ Pendiente |
 | 13 | Equivalencias en Azure | ⏳ Pendiente |
@@ -61,7 +63,18 @@ data-hub/
 │   ├── kpis.sql             # Consultas de KPIs económicos
 │   └── views.sql            # Vistas de reporting reutilizables
 ├── api/
-│   └── main.py              # API REST (FastAPI) sobre PostgreSQL
+│   └── main.py              # API REST (FastAPI) + cache Redis
+├── backend-node/
+│   ├── package.json
+│   └── server.js            # Backend Node/Express, consume la API FastAPI
+├── frontend-react/
+│   ├── package.json
+│   ├── vite.config.js
+│   ├── index.html
+│   └── src/
+│       ├── main.jsx
+│       ├── api.js           # Llamadas al backend Node
+│       └── App.jsx          # Dashboard: KPIs, tabla, filtro por departamento
 ├── main.py                  # Orquestador del pipeline ETL completo
 ├── load_to_postgres.py      # Carga de datos procesados a PostgreSQL
 ├── diagnostico.py           # Diagnóstico rápido de calidad de datos
@@ -71,6 +84,8 @@ data-hub/
 
 ## Cómo ejecutarlo
 
+Requiere 4 procesos corriendo a la vez, cada uno en su propia terminal (más adelante, en la Fase 12, se empaquetará todo con Docker Compose para simplificar esto).
+
 ### 1. Entorno Python
 
 ```bash
@@ -79,38 +94,44 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Pipeline ETL
+### 2. Pipeline ETL y base de datos
 
 ```bash
 python3 main.py
-```
-
-Lee los CSV de `data/`, los limpia, valida reglas de negocio, y deja el resultado en `data/processed/` (datos válidos) y `logs/errores_validacion/` (filas que no pasaron validación).
-
-### 3. Base de datos PostgreSQL
-
-Requiere PostgreSQL instalado localmente (`brew install postgresql@16` en Mac) y la base de datos `reporting_economico` creada:
-
-```bash
 psql reporting_economico -f sql/schema.sql
 python3 load_to_postgres.py
 psql reporting_economico -f sql/views.sql
 ```
 
-### 4. API REST
+Requiere PostgreSQL local (`brew install postgresql@16`) y Redis local (`brew install redis`), ambos arrancados con `brew services start`.
+
+### 3. API (terminal 1)
 
 ```bash
 uvicorn api.main:app --reload
 ```
+Documentación interactiva en `http://127.0.0.1:8000/docs`.
 
-Documentación interactiva en `http://127.0.0.1:8000/docs`. Endpoints disponibles:
+### 4. Backend Node (terminal 2)
 
-- `GET /projects` — lista todos los proyectos
-- `GET /projects/{id}` — detalle de un proyecto
-- `GET /projects/{id}/expenses` — gastos de un proyecto
-- `GET /projects/{id}/budget` — presupuesto de un proyecto
-- `GET /projects/{id}/summary` — resumen de ejecución presupuestaria
+```bash
+cd backend-node
+pnpm install
+pnpm start
+```
+Escucha en `http://127.0.0.1:4000`.
+
+### 5. Frontend React (terminal 3)
+
+```bash
+cd frontend-react
+pnpm install
+pnpm dev
+```
+Dashboard disponible en `http://127.0.0.1:5173`.
+
+Este proyecto usa **pnpm** en vez de npm como gestor de paquetes de Node (más rápido, resolución de dependencias más estricta).
 
 ## Notas sobre los datos
 
-Los CSV de origen se generaron sintéticamente (`generate_data.py`, no incluido en producción) e incluyen a propósito problemas de calidad reales: formatos de fecha mixtos, importes en distintas monedas/formatos, identificadores inconsistentes, valores nulos y duplicados — para practicar limpieza y validación de datos como en un caso real.
+Los CSV de origen se generaron sintéticamente e incluyen a propósito problemas de calidad reales: formatos de fecha mixtos, importes en distintas monedas/formatos, identificadores inconsistentes, valores nulos y duplicados — para practicar limpieza y validación de datos como en un caso real.
